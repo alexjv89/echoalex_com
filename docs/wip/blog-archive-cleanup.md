@@ -1,6 +1,7 @@
 # Clean Up the Blog Archive Index
 
 ## Status: NOT STARTED
+## Priority: P3: the archive renders inconsistently but works
 
 The manual blog archive in `blog.md` renders inconsistently: some entries show a human title while
 others show a raw slug, one year header is duplicated, and at least one link points at a path that
