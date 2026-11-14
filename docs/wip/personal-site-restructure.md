@@ -2,6 +2,7 @@
 
 ## Status: IN PROGRESS (~40%)
 ## Priority: P2: it's what someone about to hire Alex looks at
+## Bet: echoalex-blog
 
 Turn echoalex.com from a thin copy of LinkedIn into the place where someone who is about to hire or
 partner with Alex finds out who Alex is as a person: what Alex makes for fun, rides and is
