@@ -2,7 +2,7 @@
 
 ## Status: NOT STARTED
 ## Priority: P3: the archive renders inconsistently but works
-## Bet: echoalex-blog
+## Project: echoalex
 
 The manual blog archive in `blog.md` renders inconsistently: some entries show a human title while
 others show a raw slug, one year header is duplicated, and at least one link points at a path that
